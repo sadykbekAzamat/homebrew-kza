@@ -6,7 +6,7 @@ open-source programming language with Kazakh syntax.
 ## Install
 
 ```bash
-brew install sadykbekAzamat/kza/kzrunb
+brew install sadykbekAzamat/kza/kza
 ```
 
 Homebrew builds `kzrunb` from source and fetches Rust for the build by itself, so the first
@@ -20,15 +20,15 @@ kzrunb setup                    # once: Zig, for --target windows / linux
 kzrunb build salem.kza --target windows
 ```
 
-Update: `brew upgrade sadykbekAzamat/kza/kzrunb`.
-Remove: `brew uninstall kzrunb && brew untap sadykbekAzamat/kza`.
+Update: `brew upgrade sadykbekAzamat/kza/kza`.
+Remove: `brew uninstall kza && brew untap sadykbekAzamat/kza`.
 
 ## A new KZA release (for maintainers)
 
 After the tag `vX.Y.Z` is pushed to [sadykbekAzamat/kza](https://github.com/sadykbekAzamat/kza):
 
 ```bash
-./update.sh X.Y.Z                    # the new url and sha256 in Formula/kzrunb.rb
-git commit -am "kzrunb X.Y.Z" && git push
-brew upgrade sadykbekAzamat/kza/kzrunb && brew test sadykbekAzamat/kza/kzrunb
+./update.sh X.Y.Z                    # the new url and sha256 in Formula/kza.rb
+git commit -am "kza X.Y.Z" && git push
+brew upgrade sadykbekAzamat/kza/kza && brew test sadykbekAzamat/kza/kza
 ```

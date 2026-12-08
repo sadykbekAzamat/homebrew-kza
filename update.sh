@@ -1,12 +1,12 @@
 #!/bin/sh
-# Points Formula/kzrunb.rb at a KZA release: ./update.sh 0.6.1
+# Points Formula/kza.rb at a KZA release: ./update.sh 0.6.1
 # The tag v0.6.1 must already be on GitHub. Prints the new SHA-256; then test, commit, push.
 set -eu
 
 version=${1:?"usage: ./update.sh VERSION   (for example: ./update.sh 0.6.1)"}
 version=${version#v}
 url="https://github.com/sadykbekAzamat/kza/archive/refs/tags/v$version.tar.gz"
-formula="$(dirname "$0")/Formula/kzrunb.rb"
+formula="$(dirname "$0")/Formula/kza.rb"
 
 archive=$(mktemp)
 trap 'rm -f "$archive" "$formula.new"' EXIT
@@ -26,7 +26,7 @@ sed -e "s|^  url \".*\"|  url \"$url\"|" \
     "$formula" > "$formula.new"
 mv "$formula.new" "$formula"
 
-echo "kzrunb $version"
+echo "kza $version"
 echo "  url    $url"
 echo "  sha256 $sha"
 if grep -q "bottle do" "$formula"; then

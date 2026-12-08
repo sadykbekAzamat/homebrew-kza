@@ -1,4 +1,4 @@
-class Kzrunb < Formula
+class Kza < Formula
   desc "Programming language with Kazakh syntax: interpreter and native compiler"
   homepage "https://github.com/sadykbekAzamat/kza"
   url "https://github.com/sadykbekAzamat/kza/archive/refs/tags/v0.6.0.tar.gz"
