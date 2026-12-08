@@ -1,8 +1,8 @@
 class Kza < Formula
   desc "Programming language with Kazakh syntax: interpreter and native compiler"
   homepage "https://github.com/sadykbekAzamat/kza"
-  url "https://github.com/sadykbekAzamat/kza/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "1d4d0c92d30b7fcac33bedda610487eb2a5534e0c95f4a668fce9c4b3c164963"
+  url "https://github.com/sadykbekAzamat/kza/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "d51707a3fa38f18b705fb376f6841c58e02b9e0c2c1080fddf47e4f8343fab18"
   license "MIT"
   head "https://github.com/sadykbekAzamat/kza.git", branch: "main"
 
